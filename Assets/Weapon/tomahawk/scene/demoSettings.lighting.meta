@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7b15fbbe2dc2f9844a3b44758c8ccd04
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4890085278179872738
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 104049
+  packageName: Anubis Tomahawk
+  packageVersion: 1.0
+  assetPath: Assets/tomahawk_anubis/scene/demoSettings.lighting
+  uploadId: 539000

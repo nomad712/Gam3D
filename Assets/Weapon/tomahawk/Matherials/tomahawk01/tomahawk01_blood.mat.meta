@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: bef5adadc317fe44ead491354ca121cb
+timeCreated: 1509353490
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 104049
+  packageName: Anubis Tomahawk
+  packageVersion: 1.0
+  assetPath: Assets/tomahawk_anubis/Matherials/tomahawk01/tomahawk01_blood.mat
+  uploadId: 539000

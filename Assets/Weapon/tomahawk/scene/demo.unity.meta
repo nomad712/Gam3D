@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 82127ae8e1ba09646bd5231128617b19
+timeCreated: 1507743458
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 104049
+  packageName: Anubis Tomahawk
+  packageVersion: 1.0
+  assetPath: Assets/tomahawk_anubis/scene/demo.unity
+  uploadId: 539000

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: e362519ec7a72974dbdeb14dfb2cbb5f
+timeCreated: 1509226451
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 104049
+  packageName: Anubis Tomahawk
+  packageVersion: 1.0
+  assetPath: Assets/tomahawk_anubis/Matherials/black_render.mat
+  uploadId: 539000

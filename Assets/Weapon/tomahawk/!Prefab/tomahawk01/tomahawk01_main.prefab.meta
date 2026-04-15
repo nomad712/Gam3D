@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 499d9e55a2c0def41a43545ba562a657
+timeCreated: 1509379541
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 104049
+  packageName: Anubis Tomahawk
+  packageVersion: 1.0
+  assetPath: Assets/tomahawk_anubis/!Prefab/tomahawk01/tomahawk01_main.prefab
+  uploadId: 539000
